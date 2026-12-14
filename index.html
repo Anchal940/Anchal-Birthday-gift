@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#180f19">
+<meta name="description" content="A little birthday surprise, made with care.">
+<title>A Little Birthday Surprise ♡</title>
+<style>
+:root{--bg:#180f19;--ink:#fff4ee;--pink:#f4b6c9;--rose:#b86f91;--muted:#d3bdc9;--line:#684458}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -8%,#63344f 0,transparent 48%),var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit}.shell{max-width:1040px;margin:auto;padding:0 20px}.hero{min-height:95svh;display:grid;place-items:center;text-align:center;padding:70px 15px}.eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--pink)}h1{font-weight:400;font-size:clamp(54px,12vw,108px);line-height:.94;margin:24px 0;color:#fff1eb}h1 em{color:var(--pink);font-weight:400}.intro{max-width:560px;margin:0 auto 30px;color:var(--muted);font:15px/1.85 Arial,sans-serif}.btn{border:1px solid #f0b2c8;background:linear-gradient(135deg,#f1b7cb,#b76c90);color:#291622;padding:14px 24px;border-radius:40px;cursor:pointer;font:12px Arial,sans-serif;letter-spacing:.12em;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.section{padding:65px 0}.heading{text-align:center;font-size:clamp(32px,6vw,48px);font-weight:400;margin:0 0 12px}.sub{text-align:center;color:var(--muted);font:13px/1.7 Arial,sans-serif;margin:0 auto 34px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.polaroid{padding:9px 9px 14px;background:#f7e9e8;border-radius:5px;box-shadow:0 15px 35px #0005;transform:rotate(var(--tilt));transition:transform .25s;cursor:pointer}.polaroid:hover{transform:translateY(-5px) rotate(0)}.polaroid img{display:block;width:100%;height:clamp(260px,55vw,470px);object-fit:cover;background:#ddd}.caption{text-align:center;color:#5c394a;padding:13px 4px 0;font-size:14px}.letter{max-width:720px;margin:auto;padding:clamp(24px,6vw,52px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#302030,#211621);box-shadow:0 20px 70px #0005}.letter p{font-size:17px;line-height:1.9;color:#f4e2e8}.signature{color:var(--pink)!important}.wish{text-align:center;border-top:1px solid #59374d;border-bottom:1px solid #59374d;padding:52px 12px}.wish h2{font-weight:400;font-size:clamp(32px,7vw,54px);color:var(--pink);margin:16px 0}.wish p{font:13px/1.8 Arial,sans-serif;color:var(--muted)}footer{text-align:center;padding:35px 10px;color:#a98b9d;font:11px Arial,sans-serif;letter-spacing:.12em}.heart{color:var(--pink)}.fade{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}.fade.visible{opacity:1;transform:none}.lightbox{position:fixed;inset:0;background:#08060beF;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.lightbox.open{display:flex}.lightbox img{max-width:min(92vw,850px);max-height:85vh;object-fit:contain;border-radius:8px}.close{position:absolute;right:20px;top:16px;border:1px solid #fff8;background:#211621;color:white;border-radius:50%;width:42px;height:42px;font-size:23px;cursor:pointer}.spark{position:fixed;pointer-events:none;z-index:20;font-size:20px;animation:float 1.8s ease-out forwards}@keyframes float{to{transform:translateY(-120px) rotate(35deg);opacity:0}}@media(max-width:600px){.shell{padding:0 14px}.gallery{gap:10px}.polaroid{padding:6px 6px 10px}.polaroid img{height:270px}.caption{font-size:12px}.section{padding:48px 0}.intro{font-size:14px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little surprise, made with care</div>
+    <h1>Happy<br><em>Birthday</em> ♡</h1>
+    <p class="intro">A little page filled with favourite moments, warm wishes and a reminder that today is all about celebrating you.</p>
+    <button class="btn" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">OPEN YOUR SURPRISE ↓</button>
+  </div>
+</header>
+<main class="shell">
+  <section id="memories" class="section fade">
+    <h2 class="heading">Little moments, lovely memories</h2>
+    <p class="sub">A few favourite frames for your memory book ♡ <br><small>Tap any photo to view it larger.</small></p>
+    <div class="gallery">
+      <figure class="polaroid" style="--tilt:-1.2deg" onclick="showPhoto(1)"><img src="assets/memory-1.jpg" alt="Birthday memory one"><figcaption class="caption">A lovely little moment</figcaption></figure>
+      <figure class="polaroid" style="--tilt:1.1deg" onclick="showPhoto(2)"><img src="assets/memory-2.jpg" alt="Birthday memory two"><figcaption class="caption">A day to remember</figcaption></figure>
+      <figure class="polaroid" style="--tilt:1deg" onclick="showPhoto(3)"><img src="assets/memory-3.jpg" alt="Birthday memory three"><figcaption class="caption">Simply you</figcaption></figure>
+      <figure class="polaroid" style="--tilt:-1deg" onclick="showPhoto(4)"><img src="assets/memory-4.jpg" alt="Birthday memory four"><figcaption class="caption">One for the memory book</figcaption></figure>
+    </div>
+  </section>
+  <section class="section fade">
+    <h2 class="heading">A little note for you</h2><p class="sub">A few words from the heart</p>
+    <article class="letter">
+      <p>Happy Birthday! 💗</p>
+      <p>I wanted to make something a little different for your day — a small collection of photos, moments and words that deserve to be celebrated.</p>
+      <p>I hope your days are filled with laughter, lovely surprises and the people who make you feel appreciated. Keep being curious, kind and wonderfully yourself.</p>
+      <p>Wishing you a year full of peaceful days, exciting little adventures and memories worth keeping.</p>
+      <p class="signature">With warm wishes,<br>Always cheering for you ♡</p>
+    </article>
+  </section>
+  <section class="wish fade">
+    <div class="eyebrow">One more thing</div><h2>May your next chapter<br>be beautiful.</h2>
+    <p>More laughter · more joy · more unforgettable memories</p>
+    <button class="btn" onclick="makeWish()">MAKE A WISH ✨</button>
+    <p id="wishText" aria-live="polite"></p>
+  </section>
+</main>
+<footer>MADE WITH <span class="heart">♥</span> & A LITTLE MAGIC</footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" onclick="if(event.target===this)hidePhoto()"><button class="close" aria-label="Close photo" onclick="hidePhoto()">×</button><img id="largePhoto" src="" alt="Expanded birthday memory"></div>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+function showPhoto(n){document.getElementById('largePhoto').src=`assets/memory-${n}.jpg`;document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden'}
+function hidePhoto(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePhoto()});
+function makeWish(){document.getElementById('wishText').textContent='May all the good things find their way to you. Happy Birthday! ♡';for(let i=0;i<24;i++){let s=document.createElement('span');s.className='spark';s.textContent=['✦','♡','✨','✧'][i%4];s.style.left=(10+Math.random()*80)+'vw';s.style.top=(55+Math.random()*30)+'vh';document.body.appendChild(s);setTimeout(()=>s.remove(),1900)}}
+</script>
+</body></html>
